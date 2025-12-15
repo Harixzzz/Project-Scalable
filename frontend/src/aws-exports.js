@@ -1,9 +1,9 @@
 const awsconfig = {
   Auth: {
     Cognito: {
-      region: "us-east-2",
-      userPoolId: "us-east-2_V9i10HMTb",
-      userPoolClientId: "7fhhf73hpstdu0fdrc313n4v9t",
+      region: "us-east-1",
+      userPoolId: "us-east-1_O099e553N",
+      userPoolClientId: "120vfbb5r97d01vio63cisbqti",
       loginWith: {
         email: true,
         username: false,
